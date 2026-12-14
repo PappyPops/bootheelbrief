@@ -223,3 +223,9 @@ img { max-width: 100%; height: auto; border-radius: 8px; }
   .issue-row { grid-template-columns: 92px 1fr; }
   .issue-row img { width: 92px; }
 }
+
+/* Issue page nav (Home / Subscribe bar under the masthead) */
+.issue-nav { background: var(--paper); border-bottom: 2px solid var(--tan); }
+.issue-nav-inner { max-width: 680px; margin: 0 auto; padding: 10px 18px; display: flex; justify-content: space-between; }
+.issue-nav a { font-weight: 700; text-decoration: none; }
+.issue-nav a:hover { text-decoration: underline; }
