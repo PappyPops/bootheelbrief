@@ -234,5 +234,5 @@ img { max-width: 100%; height: auto; border-radius: 8px; }
 .masthead {
   background:
     linear-gradient(rgba(9,54,54,0.62), rgba(14,74,74,0.62)),
-    url("https://bootheelbrief.dealershiptoolbox.workers.dev/img/site/masthead-banner.jpg") center 45% / cover no-repeat var(--teal);
+    url("https://images.bootheelbrief.com/img/site/masthead-banner.jpg") center 45% / cover no-repeat var(--teal);
 }
